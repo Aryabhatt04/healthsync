@@ -1,0 +1,9 @@
+android {
+    namespace = "com.example.health"
+    compileSdkVersion 34
+
+    defaultConfig {
+        minSdkVersion 24
+        targetSdkVersion 34
+    }
+}
